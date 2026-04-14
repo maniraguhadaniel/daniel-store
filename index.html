@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DANIELSTORE electronics e-commerce store.">
+  <title>DANIELSTORE | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="home">
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="topbar">
+        <p id="greetingMessage">Welcome to DANIELSTORE</p>
+        <div class="topbar-meta">
+          <span id="liveClock">00:00:00</span>
+          <button class="theme-toggle" id="themeToggle" type="button"><i class="fa-solid fa-moon"></i> Theme</button>
+        </div>
+      </div>
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">DS</span>
+          <span><strong>DANIELSTORE</strong><small>Electronic Devices Hub</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <button class="cart-pill" id="cartButton" type="button"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cartCount">0</span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <article class="hero-copy">
+            <p class="eyebrow">Premium Tech Marketplace</p>
+            <h1>Upgrade your world with trusted electronics from DANIELSTORE.</h1>
+            <p class="hero-text">Shop phones, laptops, gaming gear, smart home devices, and audio accessories with secure checkout and responsive support.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="products.html"><i class="fa-solid fa-bag-shopping"></i> Shop Devices</a>
+              <a class="button secondary" href="services.html"><i class="fa-solid fa-headset"></i> Explore Services</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong>2,500+</strong><span>Orders delivered</span></div>
+              <div><strong>120+</strong><span>Top brands</span></div>
+              <div><strong>24/7</strong><span>Customer support</span></div>
+            </div>
+          </article>
+          <article class="hero-panel">
+            <div class="hero-slider" id="heroSlider">
+              <div class="slide slide-laptop active">
+                <span class="slide-tag">Hot Pick</span>
+                <h2>Nova X15 Pro Laptop</h2>
+                <p>Built for speed, creativity, and all-day performance.</p>
+              </div>
+              <div class="slide slide-phone">
+                <span class="slide-tag">Best Seller</span>
+                <h2>Pulse Max Smartphone</h2>
+                <p>5G power, sharp cameras, and a bright AMOLED display.</p>
+              </div>
+              <div class="slide slide-audio">
+                <span class="slide-tag">New Arrival</span>
+                <h2>EchoSound Studio Buds</h2>
+                <p>Immersive wireless audio with active noise cancellation.</p>
+              </div>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Trending Categories</p>
+              <h2>Everything modern shoppers expect from a serious electronics store.</h2>
+            </div>
+            <a class="text-link" href="gallery.html">Browse our gallery</a>
+          </div>
+          <div class="card-grid category-grid">
+            <article class="info-card"><span class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></span><h3>Smartphones</h3><p>Latest phones with fast charging and secure performance.</p></article>
+            <article class="info-card"><span class="card-icon"><i class="fa-solid fa-laptop"></i></span><h3>Laptops</h3><p>Reliable devices for study, business, and creative work.</p></article>
+            <article class="info-card"><span class="card-icon"><i class="fa-solid fa-gamepad"></i></span><h3>Gaming Gear</h3><p>Responsive accessories and stylish setup essentials.</p></article>
+            <article class="info-card"><span class="card-icon"><i class="fa-solid fa-house-signal"></i></span><h3>Smart Home</h3><p>Connected tools for comfort, security, and control.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section">
+        <div class="container promo-layout">
+          <article class="promo-banner">
+            <p class="eyebrow">Why Customers Choose Us</p>
+            <h2>Fast delivery, secure checkout, and products curated for quality.</h2>
+            <ul class="feature-list">
+              <li>Original products with warranty support</li>
+              <li>Friendly help before and after purchase</li>
+              <li>Flexible payment options for every budget</li>
+            </ul>
+          </article>
+          <aside class="mini-panel">
+            <h3>Today at DANIELSTORE</h3>
+            <p>Our team is ready to help you compare products and choose the right device.</p>
+            <a class="button tertiary" href="contact.html"><i class="fa-solid fa-comments"></i> Talk to us</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Featured Products</p>
+              <h2>Customer favorites for work, study, and entertainment.</h2>
+            </div>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-visual phone"></div>
+              <div class="product-body">
+                <h3>Pulse Max Smartphone</h3>
+                <p>128GB storage, 5G support, dual-lens camera.</p>
+                <div class="product-meta"><strong>RWF 899,000</strong><button class="button small add-cart icon-only" type="button" aria-label="Add Pulse Max Smartphone to cart"><i class="fa-solid fa-cart-plus"></i></button></div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-visual laptop"></div>
+              <div class="product-body">
+                <h3>Nova X15 Pro</h3>
+                <p>15-inch display, 16GB RAM, 512GB SSD.</p>
+                <div class="product-meta"><strong>RWF 1,450,000</strong><button class="button small add-cart icon-only" type="button" aria-label="Add Nova X15 Pro to cart"><i class="fa-solid fa-cart-plus"></i></button></div>
+              </div>
+            </article>
+            <article class="product-card">
+              <div class="product-visual audio"></div>
+              <div class="product-body">
+                <h3>EchoSound Studio Buds</h3>
+                <p>Wireless sound with fast-charging case.</p>
+                <div class="product-meta"><strong>RWF 199,000</strong><button class="button small add-cart icon-only" type="button" aria-label="Add EchoSound Studio Buds to cart"><i class="fa-solid fa-cart-plus"></i></button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>DANIELSTORE</h3><p>Your dependable electronics marketplace for modern life and smart living.</p></div>
+        <div><h4>Explore</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a></div>
+        <div><h4>Support</h4><a href="blog.html">News</a><a href="contact.html">Contact</a><a href="report.md">Project Report</a></div>
+      </div>
+      <p class="footer-note">Copyright <span id="currentYear"></span> DANIELSTORE. Designed by Daniel MANIRAGUHA.</p>
+    </footer>
+  </div>
+</body>
+</html>

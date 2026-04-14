@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | DANIELSTORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="services">
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="topbar">
+        <p id="greetingMessage">Welcome to DANIELSTORE</p>
+        <div class="topbar-meta">
+          <span id="liveClock">00:00:00</span>
+          <button class="theme-toggle" id="themeToggle" type="button"><i class="fa-solid fa-moon"></i> Theme</button>
+        </div>
+      </div>
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">DS</span>
+          <span><strong>DANIELSTORE</strong><small>Electronic Devices Hub</small></span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html" class="active">Services</a>
+          <a href="products.html">Products</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+          <button class="cart-pill" id="cartButton" type="button"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cartCount">0</span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero container">
+        <p class="eyebrow">Customer Services</p>
+        <h1>More than products, we deliver support that helps customers buy with confidence.</h1>
+        <p>DANIELSTORE combines product sales with guidance, delivery, and after-sales care to create a complete digital shopping experience.</p>
+      </section>
+
+      <section class="section">
+        <div class="container card-grid">
+          <article class="info-card">
+            <span class="card-icon"><i class="fa-solid fa-user-check"></i></span>
+            <h3>Device Consultation</h3>
+            <p>Customers get help comparing phones, laptops, and accessories based on their budget and needs.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-icon"><i class="fa-solid fa-truck-fast"></i></span>
+            <h3>Fast Delivery</h3>
+            <p>Orders are processed quickly with reliable delivery tracking and secure packaging.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-icon"><i class="fa-solid fa-file-shield"></i></span>
+            <h3>Warranty Support</h3>
+            <p>Original electronics come with support guidance for warranty claims and product assistance.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-icon"><i class="fa-solid fa-building"></i></span>
+            <h3>Business Orders</h3>
+            <p>Bulk purchasing support is available for schools, offices, startups, and community projects.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt-section">
+        <div class="container split-layout">
+          <article class="panel-card">
+            <h2>Why Our Services Matter</h2>
+            <p>Electronics shoppers need more than product listings. They need trustworthy information, fast communication, delivery assurance, and strong after-sales assistance. These services are part of what makes DANIELSTORE a professional e-commerce brand.</p>
+          </article>
+          <article class="panel-card">
+            <h2>Our Process</h2>
+            <p>Browse products, compare device options, contact our support team for guidance, place an order, and receive follow-up service when needed. The website is designed to keep each step simple and user-friendly.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>DANIELSTORE</h3><p>Your dependable electronics marketplace for modern life and smart living.</p></div>
+        <div><h4>Explore</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a></div>
+        <div><h4>Support</h4><a href="blog.html">News</a><a href="contact.html">Contact</a><a href="report.md">Project Report</a></div>
+      </div>
+      <p class="footer-note">Copyright <span id="currentYear"></span> DANIELSTORE. Designed by Daniel MANIRAGUHA.</p>
+    </footer>
+  </div>
+</body>
+</html>

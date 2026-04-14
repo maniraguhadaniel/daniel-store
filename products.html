@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | DANIELSTORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="products">
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="topbar"><p id="greetingMessage">Welcome to DANIELSTORE</p><div class="topbar-meta"><span id="liveClock">00:00:00</span><button class="theme-toggle" id="themeToggle" type="button"><i class="fa-solid fa-moon"></i> Theme</button></div></div>
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="index.html"><span class="brand-mark">DS</span><span><strong>DANIELSTORE</strong><small>Electronic Devices Hub</small></span></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="products.html" class="active">Products</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><button class="cart-pill" id="cartButton" type="button"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cartCount">0</span></button>
+        </div>
+      </nav>
+    </header>
+    <main class="page-main">
+      <section class="page-hero container">
+        <p class="eyebrow">Shop Devices</p>
+        <h1>Browse performance-ready electronics for every lifestyle.</h1>
+        <p>Use the category filters to narrow the collection and find the right device faster.</p>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <button class="filter-btn active" type="button" data-filter="all"><i class="fa-solid fa-layer-group"></i> All</button>
+            <button class="filter-btn" type="button" data-filter="phones"><i class="fa-solid fa-mobile-screen-button"></i> Phones</button>
+            <button class="filter-btn" type="button" data-filter="laptops"><i class="fa-solid fa-laptop"></i> Laptops</button>
+            <button class="filter-btn" type="button" data-filter="gaming"><i class="fa-solid fa-gamepad"></i> Gaming</button>
+            <button class="filter-btn" type="button" data-filter="audio"><i class="fa-solid fa-headphones"></i> Audio</button>
+          </div>
+          <div class="product-grid" id="productList">
+            <article class="product-card" data-category="phones"><div class="product-visual phone"></div><div class="product-body"><h3>Pulse Max Smartphone</h3><p>Flagship camera, 120Hz display, secure biometric unlock.</p><div class="product-meta"><strong>RWF 899,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add Pulse Max Smartphone to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="Pulse Max Smartphone" data-price="RWF 899,000" data-copy="A premium smartphone with 5G speed, a smooth display, and advanced camera features for work and lifestyle.">Quick View</button></div></div></div></article>
+            <article class="product-card" data-category="laptops"><div class="product-visual laptop"></div><div class="product-body"><h3>Nova X15 Pro</h3><p>Creative workstation with solid-state storage and premium display.</p><div class="product-meta"><strong>RWF 1,450,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add Nova X15 Pro to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="Nova X15 Pro" data-price="RWF 1,450,000" data-copy="A high-performance laptop designed for professional workflows, learning, and creative production.">Quick View</button></div></div></div></article>
+            <article class="product-card" data-category="gaming"><div class="product-visual gaming"></div><div class="product-body"><h3>Volt RGB Keyboard</h3><p>Mechanical switches, programmable lighting, and compact layout.</p><div class="product-meta"><strong>RWF 165,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add Volt RGB Keyboard to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="Volt RGB Keyboard" data-price="RWF 165,000" data-copy="A stylish gaming keyboard with responsive switches and customizable lighting effects.">Quick View</button></div></div></div></article>
+            <article class="product-card" data-category="audio"><div class="product-visual audio"></div><div class="product-body"><h3>EchoSound Studio Buds</h3><p>Premium wireless sound with adaptive noise cancellation.</p><div class="product-meta"><strong>RWF 199,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add EchoSound Studio Buds to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="EchoSound Studio Buds" data-price="RWF 199,000" data-copy="Compact wireless earbuds with immersive sound, comfort, and active noise cancellation.">Quick View</button></div></div></div></article>
+            <article class="product-card" data-category="phones"><div class="product-visual phone"></div><div class="product-body"><h3>Aero Lite 5G</h3><p>Balanced performance, durable battery, and elegant design.</p><div class="product-meta"><strong>RWF 649,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add Aero Lite 5G to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="Aero Lite 5G" data-price="RWF 649,000" data-copy="A value-driven smartphone with modern connectivity, dependable battery life, and a sleek finish.">Quick View</button></div></div></div></article>
+            <article class="product-card" data-category="laptops"><div class="product-visual laptop"></div><div class="product-body"><h3>Orbit Book Air</h3><p>Lightweight productivity laptop ideal for students and travel.</p><div class="product-meta"><strong>RWF 1,099,000</strong><div class="product-actions"><button class="button small add-cart icon-only" type="button" aria-label="Add Orbit Book Air to cart"><i class="fa-solid fa-cart-plus"></i></button><button class="button small button-secondary quick-view" type="button" data-name="Orbit Book Air" data-price="RWF 1,099,000" data-copy="A slim and efficient laptop built for portability, online classes, and everyday business tasks.">Quick View</button></div></div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <div class="modal-backdrop" id="productModal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <button class="modal-close" id="modalClose" type="button" aria-label="Close quick view">×</button>
+          <p class="eyebrow">Quick View</p>
+          <h2 id="modalTitle">Product</h2>
+          <p class="modal-price" id="modalPrice">RWF 0</p>
+          <p id="modalCopy">Product details will appear here.</p>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>DANIELSTORE</h3><p>Your dependable electronics marketplace for modern life and smart living.</p></div>
+        <div><h4>Explore</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a></div>
+        <div><h4>Support</h4><a href="blog.html">News</a><a href="contact.html">Contact</a><a href="report.md">Project Report</a></div>
+      </div>
+      <p class="footer-note">Copyright <span id="currentYear"></span> DANIELSTORE. Designed by Daniel MANIRAGUHA.</p>
+    </footer>
+  </div>
+</body>
+</html>

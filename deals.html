@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deals | DANIELSTORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="deals">
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="topbar"><p id="greetingMessage">Welcome to DANIELSTORE</p><div class="topbar-meta"><span id="liveClock">00:00:00</span><button class="theme-toggle" id="themeToggle" type="button"><i class="fa-solid fa-moon"></i> Theme</button></div></div>
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="index.html"><span class="brand-mark">DS</span><span><strong>DANIELSTORE</strong><small>Electronic Devices Hub</small></span></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><button class="cart-pill" id="cartButton" type="button"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cartCount">0</span></button>
+        </div>
+      </nav>
+    </header>
+    <main class="page-main">
+      <section class="page-hero container">
+        <p class="eyebrow">Weekly Offers</p>
+        <h1>Bundle more tech and save more this week.</h1>
+        <p>These featured promotions highlight value-packed combinations for home, office, and entertainment.</p>
+      </section>
+      <section class="section">
+        <div class="container deal-grid">
+          <article class="deal-card accent-one"><p class="deal-badge">Save 18%</p><h2>Creator Setup Bundle</h2><p>Laptop, wireless mouse, and USB-C dock for efficient workflows.</p><strong>RWF 1,650,000</strong></article>
+          <article class="deal-card accent-two"><p class="deal-badge">Save 22%</p><h2>Mobile Power Pack</h2><p>Smartphone, protective case, and fast charging station in one pack.</p><strong>RWF 980,000</strong></article>
+          <article class="deal-card accent-three"><p class="deal-badge">Save 15%</p><h2>Gaming Desk Starter</h2><p>RGB keyboard, precision mouse, desk mat, and stereo headset.</p><strong>RWF 315,000</strong></article>
+        </div>
+      </section>
+      <section class="section alt-section">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow">Visual Collection</p><h2>Storefront highlights inspired by smart, connected living.</h2></div></div>
+          <div class="gallery-grid">
+            <article class="gallery-card smart-home"><span>Smart Homes</span></article>
+            <article class="gallery-card workstations"><span>Workstations</span></article>
+            <article class="gallery-card portable-audio"><span>Portable Audio</span></article>
+            <article class="gallery-card gaming-spaces"><span>Gaming Spaces</span></article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>DANIELSTORE</h3><p>Your dependable electronics marketplace for modern life and smart living.</p></div>
+        <div><h4>Explore</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a></div>
+        <div><h4>Support</h4><a href="blog.html">News</a><a href="contact.html">Contact</a><a href="report.md">Project Report</a></div>
+      </div>
+      <p class="footer-note">Copyright <span id="currentYear"></span> DANIELSTORE. Designed by Daniel MANIRAGUHA.</p>
+    </footer>
+  </div>
+</body>
+</html>
